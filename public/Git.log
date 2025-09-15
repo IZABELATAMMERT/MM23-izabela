@@ -1,0 +1,1389 @@
+2025-09-15 14:24:51.697 [info] [main] Log level: Info
+2025-09-15 14:24:51.697 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2025-09-15 14:24:51.864 [info] [main] Using git "2.51.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2025-09-15 14:24:51.864 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-15 14:24:52.010 [info] > git rev-parse --show-toplevel [98ms]
+2025-09-15 14:24:52.145 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [125ms]
+2025-09-15 14:24:52.158 [info] [Model][openRepository] Opened repository (path): c:\Users\opilane\Desktop\MM23 izabela
+2025-09-15 14:24:52.158 [info] [Model][openRepository] Opened repository (real path): c:\Users\opilane\Desktop\MM23 izabela
+2025-09-15 14:24:52.159 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-15 14:24:52.165 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-15 14:24:52.178 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:24:52.258 [info] > git config --get commit.template [82ms]
+2025-09-15 14:24:52.266 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [81ms]
+2025-09-15 14:24:52.267 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:24:52.347 [info] > git status -z -uall [73ms]
+2025-09-15 14:24:52.351 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 14:24:52.383 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:24:52.449 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [88ms]
+2025-09-15 14:24:52.449 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:24:52.450 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-09-15 14:24:52.475 [info] > git config --get commit.template [99ms]
+2025-09-15 14:24:52.475 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [93ms]
+2025-09-15 14:24:52.475 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:24:52.628 [info] > git status -z -uall [146ms]
+2025-09-15 14:24:52.638 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [149ms]
+2025-09-15 14:24:52.819 [info] > git check-ignore -v -z --stdin [134ms]
+2025-09-15 14:24:54.661 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:24:54.738 [info] > git config --get commit.template [78ms]
+2025-09-15 14:24:54.746 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 14:24:54.746 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:24:54.827 [info] > git status -z -uall [74ms]
+2025-09-15 14:24:54.831 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 14:24:59.858 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:24:59.921 [info] > git config --get commit.template [70ms]
+2025-09-15 14:24:59.928 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [70ms]
+2025-09-15 14:24:59.928 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:25:00.005 [info] > git status -z -uall [71ms]
+2025-09-15 14:25:00.009 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:26:54.371 [info] > git show --textconv :us.php [81ms]
+2025-09-15 14:26:54.380 [info] > git ls-files --stage -- us.php [79ms]
+2025-09-15 14:26:54.448 [info] > git hash-object -t tree /dev/null [69ms]
+2025-09-15 14:26:54.448 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/us.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cus.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:26:54.453 [info] > git hash-object -t tree /dev/null [66ms]
+2025-09-15 14:26:54.453 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/us.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cus.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:26:54.698 [info] > git check-ignore -v -z --stdin [143ms]
+2025-09-15 14:26:55.108 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:26:55.176 [info] > git config --get commit.template [74ms]
+2025-09-15 14:26:55.184 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [76ms]
+2025-09-15 14:26:55.184 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:26:55.266 [info] > git status -z -uall [76ms]
+2025-09-15 14:26:55.270 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 14:27:43.475 [info] > git check-ignore -v -z --stdin [70ms]
+2025-09-15 14:27:43.973 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:27:44.044 [info] > git config --get commit.template [71ms]
+2025-09-15 14:27:44.051 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2025-09-15 14:27:44.051 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:27:44.130 [info] > git status -z -uall [73ms]
+2025-09-15 14:27:44.133 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:28:52.147 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:28:52.238 [info] > git config --get commit.template [91ms]
+2025-09-15 14:28:52.242 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [88ms]
+2025-09-15 14:28:52.242 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:28:52.331 [info] > git status -z -uall [82ms]
+2025-09-15 14:28:52.338 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [80ms]
+2025-09-15 14:29:06.106 [info] > git check-ignore -v -z --stdin [76ms]
+2025-09-15 14:29:07.128 [info] > git check-ignore -v -z --stdin [98ms]
+2025-09-15 14:29:20.874 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:29:20.953 [info] > git config --get commit.template [157ms]
+2025-09-15 14:29:20.960 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [85ms]
+2025-09-15 14:29:20.960 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:29:21.037 [info] > git status -z -uall [72ms]
+2025-09-15 14:29:21.039 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-09-15 14:29:57.027 [info] > git check-ignore -v -z --stdin [71ms]
+2025-09-15 14:29:57.533 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:29:57.601 [info] > git config --get commit.template [75ms]
+2025-09-15 14:29:57.607 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 14:29:57.607 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:29:57.698 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [78ms]
+2025-09-15 14:29:57.702 [info] > git status -z -uall [89ms]
+2025-09-15 14:29:59.126 [info] > git check-ignore -v -z --stdin [67ms]
+2025-09-15 14:30:13.273 [info] > git show --textconv :public/index.php [84ms]
+2025-09-15 14:30:13.274 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:30:13.277 [info] > git ls-files --stage -- public/index.php [74ms]
+2025-09-15 14:30:13.277 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:30:13.538 [info] > git check-ignore -v -z --stdin [74ms]
+2025-09-15 14:30:14.015 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:30:14.095 [info] > git config --get commit.template [80ms]
+2025-09-15 14:30:14.100 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [77ms]
+2025-09-15 14:30:14.100 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:30:14.225 [info] > git status -z -uall [118ms]
+2025-09-15 14:30:14.227 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [115ms]
+2025-09-15 14:33:06.414 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:33:06.484 [info] > git config --get commit.template [82ms]
+2025-09-15 14:33:06.488 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [75ms]
+2025-09-15 14:33:06.489 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:33:06.566 [info] > git status -z -uall [71ms]
+2025-09-15 14:33:06.568 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [66ms]
+2025-09-15 14:33:47.591 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [217ms]
+2025-09-15 14:33:47.591 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 14:33:47.592 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 14:33:52.170 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [88ms]
+2025-09-15 14:33:52.170 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 14:33:52.170 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 14:36:17.586 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [153ms]
+2025-09-15 14:36:17.586 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 14:36:17.586 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 14:36:54.471 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:36:54.551 [info] > git config --get commit.template [88ms]
+2025-09-15 14:36:54.553 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [82ms]
+2025-09-15 14:36:54.553 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:36:54.638 [info] > git status -z -uall [78ms]
+2025-09-15 14:36:54.644 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [78ms]
+2025-09-15 14:37:14.446 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:37:14.517 [info] > git config --get commit.template [86ms]
+2025-09-15 14:37:14.525 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 14:37:14.525 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:37:14.605 [info] > git status -z -uall [74ms]
+2025-09-15 14:37:14.607 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:37:58.234 [info] > git check-ignore -v -z --stdin [68ms]
+2025-09-15 14:38:03.991 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:38:04.056 [info] > git config --get commit.template [72ms]
+2025-09-15 14:38:04.065 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 14:38:04.065 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:38:04.144 [info] > git status -z -uall [73ms]
+2025-09-15 14:38:04.145 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [66ms]
+2025-09-15 14:38:04.581 [info] > git check-ignore -v -z --stdin [104ms]
+2025-09-15 14:39:20.615 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:39:20.680 [info] > git config --get commit.template [76ms]
+2025-09-15 14:39:20.687 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 14:39:20.687 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:39:20.766 [info] > git status -z -uall [73ms]
+2025-09-15 14:39:20.769 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:39:35.217 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:39:35.292 [info] > git config --get commit.template [86ms]
+2025-09-15 14:39:35.297 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [80ms]
+2025-09-15 14:39:35.297 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:39:35.381 [info] > git status -z -uall [76ms]
+2025-09-15 14:39:35.382 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 14:50:31.974 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:50:32.042 [info] > git config --get commit.template [80ms]
+2025-09-15 14:50:32.047 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 14:50:32.048 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:50:32.127 [info] > git status -z -uall [73ms]
+2025-09-15 14:50:32.130 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:51:15.271 [info] > git show --textconv :views/1index.php [96ms]
+2025-09-15 14:51:15.272 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:51:15.277 [info] > git ls-files --stage -- views/1index.php [84ms]
+2025-09-15 14:51:15.277 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:51:15.720 [info] > git check-ignore -v -z --stdin [99ms]
+2025-09-15 14:51:16.225 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:51:16.304 [info] > git config --get commit.template [90ms]
+2025-09-15 14:51:16.305 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [81ms]
+2025-09-15 14:51:16.305 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:51:16.384 [info] > git status -z -uall [73ms]
+2025-09-15 14:51:16.391 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 14:51:20.346 [info] > git check-ignore -v -z --stdin [79ms]
+2025-09-15 14:51:21.419 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:51:21.491 [info] > git config --get commit.template [79ms]
+2025-09-15 14:51:21.493 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [75ms]
+2025-09-15 14:51:21.493 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:51:21.571 [info] > git status -z -uall [71ms]
+2025-09-15 14:51:21.575 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:53:12.570 [info] > git show --textconv :public/blog.css [95ms]
+2025-09-15 14:53:12.570 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/blog.css.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cblog.css%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:53:12.578 [info] > git ls-files --stage -- public/blog.css [96ms]
+2025-09-15 14:53:12.578 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/blog.css.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cblog.css%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:53:12.882 [info] > git check-ignore -v -z --stdin [104ms]
+2025-09-15 14:53:13.374 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:53:13.438 [info] > git config --get commit.template [70ms]
+2025-09-15 14:53:13.444 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [70ms]
+2025-09-15 14:53:13.444 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:53:13.523 [info] > git status -z -uall [72ms]
+2025-09-15 14:53:13.526 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:53:30.625 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:53:30.711 [info] > git config --get commit.template [86ms]
+2025-09-15 14:53:30.713 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [80ms]
+2025-09-15 14:53:30.713 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:53:30.794 [info] > git status -z -uall [74ms]
+2025-09-15 14:53:30.796 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 14:53:42.810 [info] > git show --textconv :public/blog.rtl.css [78ms]
+2025-09-15 14:53:42.811 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/blog.rtl.css.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cblog.rtl.css%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:53:42.820 [info] > git ls-files --stage -- public/blog.rtl.css [76ms]
+2025-09-15 14:53:42.820 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/blog.rtl.css.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cblog.rtl.css%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 14:53:43.099 [info] > git check-ignore -v -z --stdin [75ms]
+2025-09-15 14:53:43.583 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:53:43.648 [info] > git config --get commit.template [75ms]
+2025-09-15 14:53:43.654 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2025-09-15 14:53:43.654 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:53:43.734 [info] > git status -z -uall [73ms]
+2025-09-15 14:53:43.735 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 14:53:49.747 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:53:49.817 [info] > git config --get commit.template [76ms]
+2025-09-15 14:53:49.825 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 14:53:49.825 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:53:49.909 [info] > git status -z -uall [76ms]
+2025-09-15 14:53:49.915 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [76ms]
+2025-09-15 14:54:49.488 [info] > git check-ignore -v -z --stdin [66ms]
+2025-09-15 14:54:50.029 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 14:54:50.101 [info] > git config --get commit.template [73ms]
+2025-09-15 14:54:50.107 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2025-09-15 14:54:50.107 [warning] [Git][getBranch] No such branch: main
+2025-09-15 14:54:50.188 [info] > git status -z -uall [74ms]
+2025-09-15 14:54:50.195 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
+2025-09-15 15:00:21.242 [info] > git check-ignore -v -z --stdin [69ms]
+2025-09-15 15:00:21.752 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:00:21.817 [info] > git config --get commit.template [71ms]
+2025-09-15 15:00:21.825 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:00:21.825 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:00:21.904 [info] > git status -z -uall [73ms]
+2025-09-15 15:00:21.907 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:01:38.092 [info] > git show --textconv :views/mainindex.php [82ms]
+2025-09-15 15:01:38.093 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:01:38.099 [info] > git ls-files --stage -- views/mainindex.php [79ms]
+2025-09-15 15:01:38.099 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:01:38.394 [info] > git check-ignore -v -z --stdin [90ms]
+2025-09-15 15:01:38.860 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:01:38.924 [info] > git config --get commit.template [71ms]
+2025-09-15 15:01:38.930 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [70ms]
+2025-09-15 15:01:38.930 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:01:39.011 [info] > git status -z -uall [74ms]
+2025-09-15 15:01:39.014 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 15:01:44.033 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:01:44.099 [info] > git config --get commit.template [73ms]
+2025-09-15 15:01:44.106 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 15:01:44.106 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:01:44.185 [info] > git status -z -uall [73ms]
+2025-09-15 15:01:44.189 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:01:51.761 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:01:51.832 [info] > git config --get commit.template [71ms]
+2025-09-15 15:01:51.840 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:01:51.840 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:01:51.920 [info] > git status -z -uall [73ms]
+2025-09-15 15:01:51.924 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 15:01:56.938 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:01:57.011 [info] > git config --get commit.template [73ms]
+2025-09-15 15:01:57.019 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [75ms]
+2025-09-15 15:01:57.019 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:01:57.096 [info] > git status -z -uall [72ms]
+2025-09-15 15:01:57.101 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:02:09.487 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:02:09.555 [info] > git config --get commit.template [75ms]
+2025-09-15 15:02:09.564 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 15:02:09.564 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:02:09.650 [info] > git status -z -uall [78ms]
+2025-09-15 15:02:09.652 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 15:02:19.419 [info] > git show --textconv :views/index2.PHP [84ms]
+2025-09-15 15:02:19.420 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:02:19.428 [info] > git ls-files --stage -- views/index2.PHP [79ms]
+2025-09-15 15:02:19.429 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:02:19.710 [info] > git check-ignore -v -z --stdin [78ms]
+2025-09-15 15:02:20.193 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:02:20.269 [info] > git config --get commit.template [84ms]
+2025-09-15 15:02:20.282 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [89ms]
+2025-09-15 15:02:20.282 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:02:20.385 [info] > git status -z -uall [97ms]
+2025-09-15 15:02:20.394 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [96ms]
+2025-09-15 15:02:49.583 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:02:49.665 [info] > git config --get commit.template [88ms]
+2025-09-15 15:02:49.696 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [113ms]
+2025-09-15 15:02:49.696 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:02:49.810 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [101ms]
+2025-09-15 15:02:49.821 [info] > git status -z -uall [118ms]
+2025-09-15 15:03:04.744 [info] > git check-ignore -v -z --stdin [104ms]
+2025-09-15 15:03:05.277 [info] > git check-ignore -v -z --stdin [85ms]
+2025-09-15 15:03:07.949 [info] > git ls-files --stage -- partials.html [103ms]
+2025-09-15 15:03:07.949 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/partials.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpartials.html%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:03:07.950 [info] > git show --textconv :partials.html [111ms]
+2025-09-15 15:03:07.950 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/partials.html.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpartials.html%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:03:07.988 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:03:08.092 [info] > git config --get commit.template [111ms]
+2025-09-15 15:03:08.100 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [112ms]
+2025-09-15 15:03:08.100 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:03:08.211 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [97ms]
+2025-09-15 15:03:08.213 [info] > git status -z -uall [105ms]
+2025-09-15 15:03:24.660 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:03:24.729 [info] > git config --get commit.template [77ms]
+2025-09-15 15:03:24.738 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 15:03:24.738 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:03:24.823 [info] > git status -z -uall [77ms]
+2025-09-15 15:03:24.825 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 15:03:54.403 [info] > git check-ignore -v -z --stdin [70ms]
+2025-09-15 15:04:06.625 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:06.692 [info] > git config --get commit.template [77ms]
+2025-09-15 15:04:06.698 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:04:06.699 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:06.775 [info] > git status -z -uall [70ms]
+2025-09-15 15:04:06.780 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:04:16.936 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:17.001 [info] > git config --get commit.template [73ms]
+2025-09-15 15:04:17.008 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 15:04:17.008 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:17.083 [info] > git status -z -uall [69ms]
+2025-09-15 15:04:17.088 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-09-15 15:04:29.158 [info] > git show --textconv :views/partials/featured.php [87ms]
+2025-09-15 15:04:29.159 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/featured.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cfeatured.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:29.160 [info] > git ls-files --stage -- views/partials/featured.php [81ms]
+2025-09-15 15:04:29.161 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/featured.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cfeatured.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:29.419 [info] > git check-ignore -v -z --stdin [72ms]
+2025-09-15 15:04:29.930 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:30.000 [info] > git config --get commit.template [78ms]
+2025-09-15 15:04:30.004 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:04:30.004 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:30.092 [info] > git status -z -uall [82ms]
+2025-09-15 15:04:30.097 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [77ms]
+2025-09-15 15:04:39.242 [info] > git show --textconv :views/partials/footer.php [78ms]
+2025-09-15 15:04:39.242 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/footer.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cfooter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:39.250 [info] > git ls-files --stage -- views/partials/footer.php [76ms]
+2025-09-15 15:04:39.251 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/footer.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cfooter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:39.522 [info] > git check-ignore -v -z --stdin [73ms]
+2025-09-15 15:04:40.025 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:40.093 [info] > git config --get commit.template [75ms]
+2025-09-15 15:04:40.098 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:04:40.098 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:40.179 [info] > git status -z -uall [73ms]
+2025-09-15 15:04:40.181 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:04:47.834 [info] > git show --textconv :views/partials/header.php [80ms]
+2025-09-15 15:04:47.835 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:47.841 [info] > git ls-files --stage -- views/partials/header.php [75ms]
+2025-09-15 15:04:47.842 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:48.112 [info] > git check-ignore -v -z --stdin [80ms]
+2025-09-15 15:04:48.605 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:48.670 [info] > git config --get commit.template [73ms]
+2025-09-15 15:04:48.677 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2025-09-15 15:04:48.677 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:48.750 [info] > git status -z -uall [68ms]
+2025-09-15 15:04:48.754 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [64ms]
+2025-09-15 15:04:58.049 [info] > git show --textconv :views/partials/hero.php [76ms]
+2025-09-15 15:04:58.050 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/hero.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Chero.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:58.056 [info] > git ls-files --stage -- views/partials/hero.php [75ms]
+2025-09-15 15:04:58.056 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/hero.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Chero.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:04:58.355 [info] > git check-ignore -v -z --stdin [82ms]
+2025-09-15 15:04:58.828 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:04:58.895 [info] > git config --get commit.template [74ms]
+2025-09-15 15:04:58.900 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:04:58.900 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:04:59.030 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [116ms]
+2025-09-15 15:04:59.051 [info] > git status -z -uall [145ms]
+2025-09-15 15:05:07.734 [info] > git show --textconv :views/partials/nav.php [86ms]
+2025-09-15 15:05:07.735 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/nav.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cnav.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:07.737 [info] > git ls-files --stage -- views/partials/nav.php [82ms]
+2025-09-15 15:05:07.738 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/nav.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cnav.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:08.035 [info] > git check-ignore -v -z --stdin [88ms]
+2025-09-15 15:05:08.498 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:05:08.566 [info] > git config --get commit.template [76ms]
+2025-09-15 15:05:08.571 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:05:08.571 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:05:08.652 [info] > git status -z -uall [75ms]
+2025-09-15 15:05:08.655 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:05:23.001 [info] > git show --textconv :views/partials/posts.php [80ms]
+2025-09-15 15:05:23.001 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:23.009 [info] > git ls-files --stage -- views/partials/posts.php [76ms]
+2025-09-15 15:05:23.009 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:23.280 [info] > git check-ignore -v -z --stdin [82ms]
+2025-09-15 15:05:23.765 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:05:23.840 [info] > git config --get commit.template [81ms]
+2025-09-15 15:05:23.841 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [76ms]
+2025-09-15 15:05:23.842 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:05:23.930 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
+2025-09-15 15:05:23.931 [info] > git status -z -uall [83ms]
+2025-09-15 15:05:30.737 [info] > git show --textconv :views/partials/sidebar.php [81ms]
+2025-09-15 15:05:30.738 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/sidebar.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Csidebar.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:30.746 [info] > git ls-files --stage -- views/partials/sidebar.php [77ms]
+2025-09-15 15:05:30.747 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/sidebar.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Csidebar.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:31.029 [info] > git check-ignore -v -z --stdin [77ms]
+2025-09-15 15:05:31.513 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:05:31.578 [info] > git config --get commit.template [74ms]
+2025-09-15 15:05:31.587 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:05:31.587 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:05:31.667 [info] > git status -z -uall [74ms]
+2025-09-15 15:05:31.671 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 15:05:41.746 [info] > git show --textconv :views/partials/theme-toggle.php [80ms]
+2025-09-15 15:05:41.746 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:41.754 [info] > git ls-files --stage -- views/partials/theme-toggle.php [76ms]
+2025-09-15 15:05:41.754 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:05:42.033 [info] > git check-ignore -v -z --stdin [81ms]
+2025-09-15 15:05:42.536 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:05:42.608 [info] > git config --get commit.template [80ms]
+2025-09-15 15:05:42.613 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [77ms]
+2025-09-15 15:05:42.613 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:05:42.702 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
+2025-09-15 15:05:42.706 [info] > git status -z -uall [86ms]
+2025-09-15 15:05:56.483 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:05:56.608 [info] > git config --get commit.template [125ms]
+2025-09-15 15:05:56.608 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [116ms]
+2025-09-15 15:05:56.608 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:05:56.713 [info] > git status -z -uall [98ms]
+2025-09-15 15:05:56.714 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [90ms]
+2025-09-15 15:06:10.336 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:06:10.410 [info] > git config --get commit.template [86ms]
+2025-09-15 15:06:10.418 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [83ms]
+2025-09-15 15:06:10.419 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:06:10.501 [info] > git status -z -uall [75ms]
+2025-09-15 15:06:10.505 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 15:06:15.529 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:06:15.601 [info] > git config --get commit.template [79ms]
+2025-09-15 15:06:15.608 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 15:06:15.608 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:06:15.691 [info] > git status -z -uall [75ms]
+2025-09-15 15:06:15.696 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 15:06:28.105 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:06:28.175 [info] > git config --get commit.template [77ms]
+2025-09-15 15:06:28.177 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 15:06:28.177 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:06:28.261 [info] > git status -z -uall [77ms]
+2025-09-15 15:06:28.264 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 15:06:41.718 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:06:41.797 [info] > git config --get commit.template [80ms]
+2025-09-15 15:06:41.802 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:06:41.802 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:06:41.882 [info] > git status -z -uall [74ms]
+2025-09-15 15:06:41.886 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 15:06:56.663 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:06:56.732 [info] > git config --get commit.template [79ms]
+2025-09-15 15:06:56.740 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 15:06:56.740 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:06:56.827 [info] > git status -z -uall [80ms]
+2025-09-15 15:06:56.832 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [78ms]
+2025-09-15 15:07:12.403 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:07:12.477 [info] > git config --get commit.template [85ms]
+2025-09-15 15:07:12.484 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [81ms]
+2025-09-15 15:07:12.484 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:07:12.563 [info] > git status -z -uall [72ms]
+2025-09-15 15:07:12.568 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:07:25.011 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:07:25.090 [info] > git config --get commit.template [80ms]
+2025-09-15 15:07:25.099 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 15:07:25.099 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:07:25.253 [info] > git status -z -uall [147ms]
+2025-09-15 15:07:25.254 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [142ms]
+2025-09-15 15:07:37.636 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:07:37.714 [info] > git config --get commit.template [79ms]
+2025-09-15 15:07:37.720 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 15:07:37.721 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:07:37.811 [info] > git status -z -uall [84ms]
+2025-09-15 15:07:37.816 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [83ms]
+2025-09-15 15:07:51.798 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:07:51.875 [info] > git config --get commit.template [85ms]
+2025-09-15 15:07:51.879 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [81ms]
+2025-09-15 15:07:51.879 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:07:51.957 [info] > git status -z -uall [71ms]
+2025-09-15 15:07:51.962 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:25:47.974 [info] > git check-ignore -v -z --stdin [70ms]
+2025-09-15 15:25:48.487 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:25:48.566 [info] > git config --get commit.template [86ms]
+2025-09-15 15:25:48.568 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [81ms]
+2025-09-15 15:25:48.568 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:25:48.646 [info] > git status -z -uall [71ms]
+2025-09-15 15:25:48.648 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-09-15 15:25:54.832 [info] > git show --textconv :public/src/router.php [84ms]
+2025-09-15 15:25:54.832 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:25:54.840 [info] > git ls-files --stage -- public/src/router.php [79ms]
+2025-09-15 15:25:54.841 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:25:55.107 [info] > git check-ignore -v -z --stdin [90ms]
+2025-09-15 15:25:55.604 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:25:55.669 [info] > git config --get commit.template [78ms]
+2025-09-15 15:25:55.676 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 15:25:55.676 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:25:55.755 [info] > git status -z -uall [73ms]
+2025-09-15 15:25:55.759 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:28:56.018 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:28:56.083 [info] > git config --get commit.template [73ms]
+2025-09-15 15:28:56.091 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:28:56.091 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:28:56.171 [info] > git status -z -uall [74ms]
+2025-09-15 15:28:56.174 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 15:31:56.962 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:31:57.029 [info] > git config --get commit.template [76ms]
+2025-09-15 15:31:57.035 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 15:31:57.035 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:31:57.112 [info] > git status -z -uall [70ms]
+2025-09-15 15:31:57.116 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:35:44.482 [info] > git show --textconv :public/src/DB.php [77ms]
+2025-09-15 15:35:44.483 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/DB.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CDB.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:35:44.485 [info] > git ls-files --stage -- public/src/DB.php [73ms]
+2025-09-15 15:35:44.486 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/DB.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CDB.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:35:44.782 [info] > git check-ignore -v -z --stdin [83ms]
+2025-09-15 15:35:45.271 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:35:45.336 [info] > git config --get commit.template [71ms]
+2025-09-15 15:35:45.342 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [71ms]
+2025-09-15 15:35:45.342 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:35:45.421 [info] > git status -z -uall [73ms]
+2025-09-15 15:35:45.425 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2025-09-15 15:36:06.994 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:36:07.061 [info] > git config --get commit.template [74ms]
+2025-09-15 15:36:07.068 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:36:07.068 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:36:07.149 [info] > git status -z -uall [74ms]
+2025-09-15 15:36:07.152 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 15:38:30.257 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [102ms]
+2025-09-15 15:38:30.257 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 15:38:30.258 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 15:38:34.160 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [76ms]
+2025-09-15 15:38:34.160 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 15:38:34.161 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 15:39:08.513 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [86ms]
+2025-09-15 15:39:08.513 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 15:39:08.515 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 15:39:12.747 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [78ms]
+2025-09-15 15:39:12.747 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 15:39:12.747 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 15:39:15.112 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [115ms]
+2025-09-15 15:39:15.112 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 15:39:15.113 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 15:43:56.340 [info] > git check-ignore -v -z --stdin [75ms]
+2025-09-15 15:43:56.838 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:43:56.904 [info] > git config --get commit.template [73ms]
+2025-09-15 15:43:56.912 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 15:43:56.912 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:43:56.993 [info] > git status -z -uall [74ms]
+2025-09-15 15:43:57.000 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
+2025-09-15 15:44:10.206 [info] > git show --textconv :public/src/Controllers/PublicController.php [80ms]
+2025-09-15 15:44:10.206 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:44:10.214 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [79ms]
+2025-09-15 15:44:10.214 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 15:44:10.492 [info] > git check-ignore -v -z --stdin [80ms]
+2025-09-15 15:44:10.980 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:44:11.048 [info] > git config --get commit.template [74ms]
+2025-09-15 15:44:11.055 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [75ms]
+2025-09-15 15:44:11.055 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:44:11.133 [info] > git status -z -uall [72ms]
+2025-09-15 15:44:11.135 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-09-15 15:52:38.566 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:52:38.646 [info] > git config --get commit.template [81ms]
+2025-09-15 15:52:38.654 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 15:52:38.654 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:52:38.732 [info] > git status -z -uall [72ms]
+2025-09-15 15:52:38.735 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 15:56:33.679 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 15:56:33.745 [info] > git config --get commit.template [73ms]
+2025-09-15 15:56:33.751 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 15:56:33.751 [warning] [Git][getBranch] No such branch: main
+2025-09-15 15:56:33.833 [info] > git status -z -uall [74ms]
+2025-09-15 15:56:33.837 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 16:00:10.939 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:00:11.006 [info] > git config --get commit.template [78ms]
+2025-09-15 16:00:11.014 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 16:00:11.014 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:00:11.093 [info] > git status -z -uall [73ms]
+2025-09-15 16:00:11.097 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 16:00:29.148 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:00:29.248 [info] > git config --get commit.template [113ms]
+2025-09-15 16:00:29.248 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [100ms]
+2025-09-15 16:00:29.248 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:00:29.370 [info] > git status -z -uall [112ms]
+2025-09-15 16:00:29.380 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [114ms]
+2025-09-15 16:06:43.615 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [159ms]
+2025-09-15 16:06:43.615 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 16:06:43.616 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 16:06:57.087 [info] > git add -A -- . [156ms]
+2025-09-15 16:06:57.087 [info] warning: in the working copy of 'Readme.md', LF will be replaced by CRLF the next time Git touches it
+2025-09-15 16:06:57.102 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:06:57.167 [info] > git config --get commit.template [72ms]
+2025-09-15 16:06:57.174 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 16:06:57.174 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:06:57.251 [info] > git status -z -uall [70ms]
+2025-09-15 16:06:57.254 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-09-15 16:06:57.381 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [115ms]
+2025-09-15 16:06:57.381 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-09-15 16:06:57.514 [info] > git config --get-all user.name [122ms]
+2025-09-15 16:06:57.531 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:06:57.659 [info] > git config --get commit.template [130ms]
+2025-09-15 16:06:57.663 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [120ms]
+2025-09-15 16:06:57.663 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:06:57.794 [info] > git ls-tree -l HEAD -- public/index.php [163ms]
+2025-09-15 16:06:57.794 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:06:57.794 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:06:57.795 [info] > git show --textconv :public/index.php [211ms]
+2025-09-15 16:06:57.795 [info] > git show --textconv HEAD:public/index.php [186ms]
+2025-09-15 16:06:57.795 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:06:57.811 [info] > git ls-files --stage -- public/index.php [187ms]
+2025-09-15 16:06:57.819 [info] > git status -z -uall [148ms]
+2025-09-15 16:06:57.830 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [152ms]
+2025-09-15 16:06:57.937 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [119ms]
+2025-09-15 16:07:01.552 [info] > git ls-files --stage -- public/index.php [89ms]
+2025-09-15 16:07:01.647 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [88ms]
+2025-09-15 16:07:01.873 [info] > git show --textconv :public/index.php [179ms]
+2025-09-15 16:07:13.137 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [88ms]
+2025-09-15 16:07:13.137 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-09-15 16:07:13.213 [info] > git config --get-all user.name [70ms]
+2025-09-15 16:07:13.227 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:07:13.293 [info] > git config --get commit.template [72ms]
+2025-09-15 16:07:13.299 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 16:07:13.300 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:07:13.382 [info] > git status -z -uall [75ms]
+2025-09-15 16:07:13.384 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 16:07:15.752 [info] > git ls-files --stage -- public/index.php [196ms]
+2025-09-15 16:07:15.853 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [94ms]
+2025-09-15 16:07:15.932 [info] > git show --textconv :public/index.php [70ms]
+2025-09-15 16:08:12.890 [info] > git show --textconv HEAD:public/src/router.php [99ms]
+2025-09-15 16:08:12.891 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:08:12.897 [info] > git show --textconv :public/src/router.php [117ms]
+2025-09-15 16:08:12.897 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:08:12.906 [info] > git ls-files --stage -- public/src/router.php [108ms]
+2025-09-15 16:08:12.906 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:08:12.916 [info] > git ls-tree -l HEAD -- public/src/router.php [110ms]
+2025-09-15 16:08:12.916 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:08:12.916 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5Crouter.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:08:27.945 [info] > git show --textconv :public/src/Controllers/Router.php [88ms]
+2025-09-15 16:08:27.945 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/Router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CRouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:08:27.953 [info] > git ls-files --stage -- public/src/Controllers/Router.php [87ms]
+2025-09-15 16:08:27.953 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/Router.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CRouter.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:08:28.235 [info] > git check-ignore -v -z --stdin [92ms]
+2025-09-15 16:08:28.746 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:08:28.811 [info] > git config --get commit.template [77ms]
+2025-09-15 16:08:28.818 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 16:08:28.818 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:08:28.897 [info] > git status -z -uall [74ms]
+2025-09-15 16:08:28.901 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 16:08:32.922 [info] > git check-ignore -v -z --stdin [76ms]
+2025-09-15 16:08:33.912 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:08:33.983 [info] > git config --get commit.template [71ms]
+2025-09-15 16:08:33.992 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 16:08:33.992 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:08:34.071 [info] > git status -z -uall [72ms]
+2025-09-15 16:08:34.073 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2025-09-15 16:16:02.486 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:16:02.555 [info] > git config --get commit.template [77ms]
+2025-09-15 16:16:02.560 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 16:16:02.560 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:16:02.639 [info] > git status -z -uall [73ms]
+2025-09-15 16:16:02.643 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 16:29:07.792 [info] > git show --textconv :public/index.php [138ms]
+2025-09-15 16:29:07.802 [info] > git show --textconv HEAD:public/index.php [135ms]
+2025-09-15 16:29:07.802 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:29:07.807 [info] > git ls-tree -l HEAD -- public/index.php [122ms]
+2025-09-15 16:29:07.807 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:29:07.808 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:29:07.814 [info] > git ls-files --stage -- public/index.php [136ms]
+2025-09-15 16:29:07.891 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 16:34:26.937 [info] > git ls-files --stage -- views/partials/theme-toggle.php [168ms]
+2025-09-15 16:34:26.963 [info] > git show --textconv :views/partials/theme-toggle.php [212ms]
+2025-09-15 16:34:26.963 [info] > git ls-tree -l HEAD -- views/partials/theme-toggle.php [187ms]
+2025-09-15 16:34:26.963 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:34:26.964 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:34:26.964 [info] > git show --textconv HEAD:views/partials/theme-toggle.php [205ms]
+2025-09-15 16:34:26.964 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:34:27.089 [info] > git cat-file -s 3e2cf2acfc31af9a39f45a9ceab5892ab19ddfc2 [144ms]
+2025-09-15 16:34:28.490 [info] > git show --textconv HEAD:public/index.php [116ms]
+2025-09-15 16:34:28.490 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:34:28.504 [info] > git show --textconv :public/index.php [137ms]
+2025-09-15 16:34:28.508 [info] > git ls-files --stage -- public/index.php [124ms]
+2025-09-15 16:34:28.516 [info] > git ls-tree -l HEAD -- public/index.php [124ms]
+2025-09-15 16:34:28.516 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:34:28.516 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:34:28.587 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [72ms]
+2025-09-15 16:45:08.933 [info] > git show --textconv HEAD:public/index.php [79ms]
+2025-09-15 16:45:08.934 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:45:08.937 [info] > git ls-tree -l HEAD -- public/index.php [76ms]
+2025-09-15 16:45:08.937 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:45:08.938 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:46:04.489 [info] > git check-ignore -v -z --stdin [77ms]
+2025-09-15 16:46:04.980 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:46:05.060 [info] > git config --get commit.template [79ms]
+2025-09-15 16:46:05.064 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [77ms]
+2025-09-15 16:46:05.065 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:46:05.150 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 16:46:05.151 [info] > git status -z -uall [79ms]
+2025-09-15 16:46:36.280 [info] > git show --textconv :routes.php [83ms]
+2025-09-15 16:46:36.280 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/routes.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Croutes.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:46:36.286 [info] > git ls-files --stage -- routes.php [79ms]
+2025-09-15 16:46:36.286 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/routes.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Croutes.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 16:46:36.576 [info] > git check-ignore -v -z --stdin [82ms]
+2025-09-15 16:46:37.060 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 16:46:37.129 [info] > git config --get commit.template [76ms]
+2025-09-15 16:46:37.138 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [78ms]
+2025-09-15 16:46:37.138 [warning] [Git][getBranch] No such branch: main
+2025-09-15 16:46:37.221 [info] > git status -z -uall [76ms]
+2025-09-15 16:46:37.224 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 16:46:54.698 [info] > git ls-tree -l HEAD -- public/index.php [105ms]
+2025-09-15 16:46:54.698 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:46:54.699 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:46:54.699 [info] > git ls-files --stage -- public/index.php [116ms]
+2025-09-15 16:46:54.706 [info] > git show --textconv HEAD:public/index.php [134ms]
+2025-09-15 16:46:54.706 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:46:54.707 [info] > git show --textconv :public/index.php [153ms]
+2025-09-15 16:46:54.775 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [69ms]
+2025-09-15 16:47:16.442 [info] > git show --textconv :public/index.php [141ms]
+2025-09-15 16:47:16.444 [info] > git show --textconv HEAD:public/index.php [134ms]
+2025-09-15 16:47:16.444 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:47:16.448 [info] > git ls-files --stage -- public/index.php [130ms]
+2025-09-15 16:47:16.455 [info] > git ls-tree -l HEAD -- public/index.php [128ms]
+2025-09-15 16:47:16.455 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:47:16.456 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:47:16.527 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [72ms]
+2025-09-15 16:48:23.180 [info] > git show --textconv :public/index.php [115ms]
+2025-09-15 16:48:23.184 [info] > git show --textconv HEAD:public/index.php [111ms]
+2025-09-15 16:48:23.184 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:48:23.189 [info] > git ls-files --stage -- public/index.php [109ms]
+2025-09-15 16:48:23.197 [info] > git ls-tree -l HEAD -- public/index.php [108ms]
+2025-09-15 16:48:23.197 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:48:23.197 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:48:23.263 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [68ms]
+2025-09-15 16:58:18.460 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [140ms]
+2025-09-15 16:58:18.460 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:58:18.463 [info] > git show --textconv :public/src/Controllers/PublicController.php [155ms]
+2025-09-15 16:58:18.466 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [138ms]
+2025-09-15 16:58:18.490 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [146ms]
+2025-09-15 16:58:18.490 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:58:18.491 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:58:18.546 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [72ms]
+2025-09-15 16:58:34.701 [info] > git show --textconv :public/src/Controllers/PublicController.php [118ms]
+2025-09-15 16:58:34.702 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [110ms]
+2025-09-15 16:58:34.702 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:58:34.705 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [106ms]
+2025-09-15 16:58:34.715 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [105ms]
+2025-09-15 16:58:34.715 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:58:34.716 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:58:34.785 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [73ms]
+2025-09-15 16:59:07.363 [info] > git show --textconv :public/src/Controllers/PublicController.php [102ms]
+2025-09-15 16:59:07.390 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [114ms]
+2025-09-15 16:59:07.404 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [135ms]
+2025-09-15 16:59:07.405 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:59:07.409 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [126ms]
+2025-09-15 16:59:07.409 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:59:07.410 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:59:07.475 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [79ms]
+2025-09-15 16:59:49.324 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [90ms]
+2025-09-15 16:59:49.324 [info] fatal: Not a valid object name HEAD
+2025-09-15 16:59:49.324 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:59:49.329 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [104ms]
+2025-09-15 16:59:49.344 [info] > git show --textconv :public/src/Controllers/PublicController.php [133ms]
+2025-09-15 16:59:49.345 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [127ms]
+2025-09-15 16:59:49.345 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 16:59:49.405 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [70ms]
+2025-09-15 17:00:00.734 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [76ms]
+2025-09-15 17:00:00.735 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:00:00.742 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [76ms]
+2025-09-15 17:00:00.742 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:00:00.742 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:00:22.931 [info] > git show --textconv :public/src/Controllers/PublicController.php [300ms]
+2025-09-15 17:00:22.936 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [289ms]
+2025-09-15 17:00:22.938 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:00:22.941 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [279ms]
+2025-09-15 17:00:22.949 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [271ms]
+2025-09-15 17:00:22.949 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:00:22.950 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:00:23.023 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [75ms]
+2025-09-15 17:05:06.935 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [104ms]
+2025-09-15 17:05:06.942 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [119ms]
+2025-09-15 17:05:06.942 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:05:06.944 [info] > git show --textconv :public/src/Controllers/PublicController.php [128ms]
+2025-09-15 17:05:06.950 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [112ms]
+2025-09-15 17:05:06.950 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:05:06.951 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:05:07.023 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [81ms]
+2025-09-15 17:06:19.397 [info] > git show --textconv :public/index.php [103ms]
+2025-09-15 17:06:19.419 [info] > git ls-tree -l HEAD -- public/index.php [101ms]
+2025-09-15 17:06:19.419 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:06:19.419 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:06:19.435 [info] > git show --textconv HEAD:public/index.php [134ms]
+2025-09-15 17:06:19.435 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:06:19.439 [info] > git ls-files --stage -- public/index.php [129ms]
+2025-09-15 17:06:19.516 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 17:07:57.063 [info] > git show --textconv HEAD:public/index.php [119ms]
+2025-09-15 17:07:57.063 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:07:57.064 [info] > git show --textconv :public/index.php [137ms]
+2025-09-15 17:07:57.075 [info] > git ls-files --stage -- public/index.php [122ms]
+2025-09-15 17:07:57.091 [info] > git ls-tree -l HEAD -- public/index.php [130ms]
+2025-09-15 17:07:57.091 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:07:57.092 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:07:57.153 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [72ms]
+2025-09-15 17:07:57.330 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:07:57.426 [info] > git config --get commit.template [97ms]
+2025-09-15 17:07:57.436 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [89ms]
+2025-09-15 17:07:57.436 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:07:57.524 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
+2025-09-15 17:07:57.525 [info] > git status -z -uall [83ms]
+2025-09-15 17:13:13.735 [info] > git show --textconv :helpers.php [83ms]
+2025-09-15 17:13:13.735 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/helpers.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Chelpers.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:13:13.739 [info] > git ls-files --stage -- helpers.php [77ms]
+2025-09-15 17:13:13.740 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/helpers.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Chelpers.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:13:14.037 [info] > git check-ignore -v -z --stdin [91ms]
+2025-09-15 17:13:14.519 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:13:14.587 [info] > git config --get commit.template [74ms]
+2025-09-15 17:13:14.591 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 17:13:14.592 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:13:14.677 [info] > git status -z -uall [79ms]
+2025-09-15 17:13:14.679 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [73ms]
+2025-09-15 17:13:29.370 [info] > git show --textconv :public/index.php [126ms]
+2025-09-15 17:13:29.374 [info] > git show --textconv HEAD:public/index.php [112ms]
+2025-09-15 17:13:29.375 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:13:29.383 [info] > git ls-files --stage -- public/index.php [110ms]
+2025-09-15 17:13:29.395 [info] > git ls-tree -l HEAD -- public/index.php [113ms]
+2025-09-15 17:13:29.395 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:13:29.396 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:13:29.459 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 17:13:39.192 [info] > git show --textconv :public/src/Controllers/PublicController.php [130ms]
+2025-09-15 17:13:39.202 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [113ms]
+2025-09-15 17:13:39.211 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [134ms]
+2025-09-15 17:13:39.212 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:13:39.215 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [115ms]
+2025-09-15 17:13:39.215 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:13:39.215 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:13:39.284 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [76ms]
+2025-09-15 17:14:17.903 [info] > git show --textconv HEAD:public/index.php [120ms]
+2025-09-15 17:14:17.903 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:17.904 [info] > git show --textconv :public/index.php [134ms]
+2025-09-15 17:14:17.914 [info] > git ls-tree -l HEAD -- public/index.php [111ms]
+2025-09-15 17:14:17.914 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:14:17.914 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:17.922 [info] > git ls-files --stage -- public/index.php [127ms]
+2025-09-15 17:14:17.944 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:14:18.029 [info] > git config --get commit.template [90ms]
+2025-09-15 17:14:18.031 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [102ms]
+2025-09-15 17:14:18.036 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [83ms]
+2025-09-15 17:14:18.036 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:14:18.132 [info] > git status -z -uall [89ms]
+2025-09-15 17:14:18.136 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [86ms]
+2025-09-15 17:14:27.616 [info] > git ls-files --stage -- public/index.php [229ms]
+2025-09-15 17:14:27.623 [info] > git ls-tree -l HEAD -- public/index.php [193ms]
+2025-09-15 17:14:27.624 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:14:27.624 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:27.624 [info] > git show --textconv HEAD:public/index.php [244ms]
+2025-09-15 17:14:27.624 [info] > git show --textconv :public/index.php [253ms]
+2025-09-15 17:14:27.626 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:27.697 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [74ms]
+2025-09-15 17:14:32.351 [info] > git show --textconv HEAD:public/index.php [76ms]
+2025-09-15 17:14:32.352 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:32.357 [info] > git ls-tree -l HEAD -- public/index.php [73ms]
+2025-09-15 17:14:32.357 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:14:32.358 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:51.745 [info] > git show --textconv :public/src/Controllers/PublicController.php [110ms]
+2025-09-15 17:14:51.751 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [107ms]
+2025-09-15 17:14:51.752 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:51.752 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [101ms]
+2025-09-15 17:14:51.777 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [119ms]
+2025-09-15 17:14:51.777 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:14:51.778 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:14:51.830 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [72ms]
+2025-09-15 17:16:54.337 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [110ms]
+2025-09-15 17:16:54.337 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:16:54.341 [info] > git show --textconv :public/src/Controllers/PublicController.php [129ms]
+2025-09-15 17:16:54.344 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [107ms]
+2025-09-15 17:16:54.362 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [115ms]
+2025-09-15 17:16:54.362 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:16:54.363 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:16:54.420 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [71ms]
+2025-09-15 17:18:59.163 [info] > git show --textconv :public/src/Controllers/PublicController.php [113ms]
+2025-09-15 17:18:59.174 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [115ms]
+2025-09-15 17:18:59.174 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:18:59.177 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [110ms]
+2025-09-15 17:18:59.194 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [117ms]
+2025-09-15 17:18:59.194 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:18:59.194 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:18:59.261 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [76ms]
+2025-09-15 17:46:29.997 [info] > git show --textconv :views/partials/us.php [92ms]
+2025-09-15 17:46:29.998 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/us.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cus.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:46:30.004 [info] > git ls-files --stage -- views/partials/us.php [89ms]
+2025-09-15 17:46:30.004 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/us.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cus.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:46:30.273 [info] > git check-ignore -v -z --stdin [84ms]
+2025-09-15 17:46:30.773 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:46:30.843 [info] > git config --get commit.template [76ms]
+2025-09-15 17:46:30.855 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [82ms]
+2025-09-15 17:46:30.855 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:46:30.938 [info] > git status -z -uall [76ms]
+2025-09-15 17:46:30.941 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 17:46:50.411 [info] > git show --textconv :public/index.php [139ms]
+2025-09-15 17:46:50.411 [info] > git ls-files --stage -- public/index.php [126ms]
+2025-09-15 17:46:50.428 [info] > git ls-tree -l HEAD -- public/index.php [135ms]
+2025-09-15 17:46:50.428 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:46:50.428 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:50.432 [info] > git show --textconv HEAD:public/index.php [153ms]
+2025-09-15 17:46:50.432 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:50.499 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [81ms]
+2025-09-15 17:46:55.850 [info] > git show --textconv HEAD:views/index.php [117ms]
+2025-09-15 17:46:55.850 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:55.861 [info] > git show --textconv :views/index.php [139ms]
+2025-09-15 17:46:55.882 [info] > git ls-files --stage -- views/index.php [139ms]
+2025-09-15 17:46:55.892 [info] > git ls-tree -l HEAD -- views/index.php [141ms]
+2025-09-15 17:46:55.892 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:46:55.892 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:55.962 [info] > git cat-file -s 958ec51d9117b1acef03a80472d3b4f1f3b57a34 [72ms]
+2025-09-15 17:46:59.428 [info] > git show --textconv :views/partials/header.php [121ms]
+2025-09-15 17:46:59.434 [info] > git show --textconv HEAD:views/partials/header.php [120ms]
+2025-09-15 17:46:59.434 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:59.435 [info] > git ls-files --stage -- views/partials/header.php [111ms]
+2025-09-15 17:46:59.451 [info] > git ls-tree -l HEAD -- views/partials/header.php [119ms]
+2025-09-15 17:46:59.451 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:46:59.451 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:46:59.521 [info] > git cat-file -s a578a945181586a6940947872fae080e254744c5 [77ms]
+2025-09-15 17:48:36.419 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:48:36.494 [info] > git config --get commit.template [75ms]
+2025-09-15 17:48:36.501 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [73ms]
+2025-09-15 17:48:36.501 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:48:36.579 [info] > git status -z -uall [71ms]
+2025-09-15 17:48:36.584 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 17:48:48.796 [info] > git show --textconv HEAD:views/partials/header.php [103ms]
+2025-09-15 17:48:48.797 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:48.815 [info] > git ls-files --stage -- views/partials/header.php [115ms]
+2025-09-15 17:48:48.831 [info] > git ls-tree -l HEAD -- views/partials/header.php [117ms]
+2025-09-15 17:48:48.831 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:48:48.831 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:48.832 [info] > git show --textconv :views/partials/header.php [148ms]
+2025-09-15 17:48:48.895 [info] > git cat-file -s a578a945181586a6940947872fae080e254744c5 [73ms]
+2025-09-15 17:48:50.343 [info] > git show --textconv :public/index.php [122ms]
+2025-09-15 17:48:50.346 [info] > git show --textconv HEAD:public/index.php [117ms]
+2025-09-15 17:48:50.346 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:50.351 [info] > git ls-tree -l HEAD -- public/index.php [102ms]
+2025-09-15 17:48:50.351 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:48:50.352 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:50.353 [info] > git ls-files --stage -- public/index.php [115ms]
+2025-09-15 17:48:50.435 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [75ms]
+2025-09-15 17:48:51.641 [info] > git show --textconv :public/src/Controllers/PublicController.php [121ms]
+2025-09-15 17:48:51.650 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [112ms]
+2025-09-15 17:48:51.658 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [129ms]
+2025-09-15 17:48:51.659 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:51.659 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [114ms]
+2025-09-15 17:48:51.659 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:48:51.659 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:51.730 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [72ms]
+2025-09-15 17:48:56.126 [info] > git ls-tree -l HEAD -- views/partials/header.php [102ms]
+2025-09-15 17:48:56.127 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:48:56.127 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:56.127 [info] > git show --textconv :views/partials/header.php [130ms]
+2025-09-15 17:48:56.136 [info] > git ls-files --stage -- views/partials/header.php [119ms]
+2025-09-15 17:48:56.143 [info] > git show --textconv HEAD:views/partials/header.php [135ms]
+2025-09-15 17:48:56.144 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:48:56.212 [info] > git cat-file -s a578a945181586a6940947872fae080e254744c5 [69ms]
+2025-09-15 17:49:20.090 [info] > git show --textconv :views/partials/index.phpõ [84ms]
+2025-09-15 17:49:20.091 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/index.php%C3%B5.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cindex.php%C3%B5%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:49:20.099 [info] > git ls-files --stage -- views/partials/index.phpõ [82ms]
+2025-09-15 17:49:20.099 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/index.php%C3%B5.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cindex.php%C3%B5%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:49:20.369 [info] > git check-ignore -v -z --stdin [84ms]
+2025-09-15 17:49:20.871 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:49:20.947 [info] > git config --get commit.template [84ms]
+2025-09-15 17:49:20.951 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 17:49:20.951 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:49:21.033 [info] > git status -z -uall [75ms]
+2025-09-15 17:49:21.036 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 17:49:31.751 [info] > git show --textconv :views/partials/index.php [82ms]
+2025-09-15 17:49:31.751 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:49:31.757 [info] > git ls-files --stage -- views/partials/index.php [79ms]
+2025-09-15 17:49:31.757 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cindex.php%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:49:32.066 [info] > git check-ignore -v -z --stdin [92ms]
+2025-09-15 17:49:32.518 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:49:32.597 [info] > git config --get commit.template [79ms]
+2025-09-15 17:49:32.604 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 17:49:32.604 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:49:32.687 [info] > git status -z -uall [76ms]
+2025-09-15 17:49:32.689 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 17:49:37.702 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:49:37.779 [info] > git config --get commit.template [77ms]
+2025-09-15 17:49:37.785 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [77ms]
+2025-09-15 17:49:37.785 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:49:37.867 [info] > git status -z -uall [76ms]
+2025-09-15 17:49:37.870 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2025-09-15 17:49:50.191 [info] > git show --textconv :views/index2.PHP [109ms]
+2025-09-15 17:49:50.260 [info] > git show --textconv HEAD:views/index2.PHP [163ms]
+2025-09-15 17:49:50.260 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:49:50.263 [info] > git ls-tree -l HEAD -- views/index2.PHP [150ms]
+2025-09-15 17:49:50.263 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:49:50.263 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:49:50.264 [info] > git ls-files --stage -- views/index2.PHP [159ms]
+2025-09-15 17:49:50.344 [info] > git cat-file -s b32202d0ed99521d0469e58abfb326e9b85b97cc [74ms]
+2025-09-15 17:49:52.059 [info] > git show --textconv :views/mainindex.php [111ms]
+2025-09-15 17:49:52.068 [info] > git ls-tree -l HEAD -- views/mainindex.php [95ms]
+2025-09-15 17:49:52.068 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:49:52.068 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:49:52.073 [info] > git show --textconv HEAD:views/mainindex.php [118ms]
+2025-09-15 17:49:52.074 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:49:52.076 [info] > git ls-files --stage -- views/mainindex.php [111ms]
+2025-09-15 17:49:52.151 [info] > git cat-file -s 0435db8ec848222fff086be8e7142075b2601899 [68ms]
+2025-09-15 17:50:08.515 [info] > git show --textconv :views/index.php [125ms]
+2025-09-15 17:50:08.519 [info] > git show --textconv HEAD:views/index.php [122ms]
+2025-09-15 17:50:08.520 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:08.524 [info] > git ls-tree -l HEAD -- views/index.php [111ms]
+2025-09-15 17:50:08.524 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:08.525 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:08.529 [info] > git ls-files --stage -- views/index.php [125ms]
+2025-09-15 17:50:08.605 [info] > git cat-file -s 958ec51d9117b1acef03a80472d3b4f1f3b57a34 [69ms]
+2025-09-15 17:50:09.162 [info] > git show --textconv HEAD:views/mainindex.php [107ms]
+2025-09-15 17:50:09.162 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:09.168 [info] > git show --textconv :views/mainindex.php [126ms]
+2025-09-15 17:50:09.170 [info] > git ls-tree -l HEAD -- views/mainindex.php [95ms]
+2025-09-15 17:50:09.170 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:09.170 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/mainindex.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cmainindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:09.174 [info] > git ls-files --stage -- views/mainindex.php [108ms]
+2025-09-15 17:50:09.249 [info] > git cat-file -s 0435db8ec848222fff086be8e7142075b2601899 [69ms]
+2025-09-15 17:50:11.340 [info] > git show --textconv :views/partials/theme-toggle.php [135ms]
+2025-09-15 17:50:11.341 [info] > git show --textconv HEAD:views/partials/theme-toggle.php [126ms]
+2025-09-15 17:50:11.342 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:11.348 [info] > git ls-tree -l HEAD -- views/partials/theme-toggle.php [120ms]
+2025-09-15 17:50:11.348 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:11.349 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/theme-toggle.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Ctheme-toggle.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:11.360 [info] > git ls-files --stage -- views/partials/theme-toggle.php [138ms]
+2025-09-15 17:50:11.434 [info] > git cat-file -s 3e2cf2acfc31af9a39f45a9ceab5892ab19ddfc2 [68ms]
+2025-09-15 17:50:12.072 [info] > git show --textconv :views/partials/sidebar.php [117ms]
+2025-09-15 17:50:12.074 [info] > git show --textconv HEAD:views/partials/sidebar.php [110ms]
+2025-09-15 17:50:12.075 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/sidebar.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Csidebar.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:12.087 [info] > git ls-files --stage -- views/partials/sidebar.php [114ms]
+2025-09-15 17:50:12.095 [info] > git ls-tree -l HEAD -- views/partials/sidebar.php [114ms]
+2025-09-15 17:50:12.095 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:12.095 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/sidebar.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Csidebar.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:12.170 [info] > git cat-file -s d31cb86451229f0f01aac9d606c027884ab0f546 [75ms]
+2025-09-15 17:50:13.150 [info] > git show --textconv :views/partials/posts.php [124ms]
+2025-09-15 17:50:13.151 [info] > git ls-tree -l HEAD -- views/partials/posts.php [100ms]
+2025-09-15 17:50:13.151 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:13.152 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:13.155 [info] > git show --textconv HEAD:views/partials/posts.php [121ms]
+2025-09-15 17:50:13.155 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:13.158 [info] > git ls-files --stage -- views/partials/posts.php [116ms]
+2025-09-15 17:50:13.231 [info] > git cat-file -s 2279d90233d99450eca151946496392c9c263dd5 [66ms]
+2025-09-15 17:50:13.739 [info] > git show --textconv :views/partials/nav.php [131ms]
+2025-09-15 17:50:13.753 [info] > git ls-tree -l HEAD -- views/partials/nav.php [122ms]
+2025-09-15 17:50:13.753 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:13.753 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/nav.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cnav.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:13.758 [info] > git show --textconv HEAD:views/partials/nav.php [142ms]
+2025-09-15 17:50:13.759 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/nav.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cnav.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:13.762 [info] > git ls-files --stage -- views/partials/nav.php [139ms]
+2025-09-15 17:50:13.837 [info] > git cat-file -s bc162d9ebfb422dbba9c3d345aacd667f450fe45 [68ms]
+2025-09-15 17:50:16.981 [info] > git show --textconv HEAD:Readme.md [334ms]
+2025-09-15 17:50:16.984 [info] > git ls-tree -l HEAD -- Readme.md [298ms]
+2025-09-15 17:50:16.984 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:16.984 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/Readme.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5CReadme.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:16.985 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/Readme.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5CReadme.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:16.985 [info] > git ls-files --stage -- Readme.md [329ms]
+2025-09-15 17:50:17.159 [info] > git show --textconv :Readme.md [522ms]
+2025-09-15 17:50:17.167 [info] > git cat-file -s 59a695cd4255c7509a60b611b3abbda818b5a103 [176ms]
+2025-09-15 17:50:18.042 [info] > git show --textconv :public/index.php [133ms]
+2025-09-15 17:50:18.046 [info] > git ls-files --stage -- public/index.php [113ms]
+2025-09-15 17:50:18.053 [info] > git show --textconv HEAD:public/index.php [131ms]
+2025-09-15 17:50:18.053 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:18.054 [info] > git ls-tree -l HEAD -- public/index.php [113ms]
+2025-09-15 17:50:18.054 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:18.054 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:18.121 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [68ms]
+2025-09-15 17:50:21.121 [info] > git ls-files --stage -- Readme.md [282ms]
+2025-09-15 17:50:21.135 [info] > git show --textconv HEAD:Readme.md [303ms]
+2025-09-15 17:50:21.135 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/Readme.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5CReadme.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:21.146 [info] > git show --textconv :Readme.md [322ms]
+2025-09-15 17:50:21.169 [info] > git ls-tree -l HEAD -- Readme.md [236ms]
+2025-09-15 17:50:21.169 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:21.169 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/Readme.md.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5CReadme.md%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:21.221 [info] > git cat-file -s 59a695cd4255c7509a60b611b3abbda818b5a103 [93ms]
+2025-09-15 17:50:21.591 [info] > git show --textconv HEAD:public/index.php [121ms]
+2025-09-15 17:50:21.591 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:21.592 [info] > git show --textconv :public/index.php [134ms]
+2025-09-15 17:50:21.598 [info] > git ls-files --stage -- public/index.php [118ms]
+2025-09-15 17:50:21.605 [info] > git ls-tree -l HEAD -- public/index.php [112ms]
+2025-09-15 17:50:21.605 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:50:21.606 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:50:21.674 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 17:51:51.730 [info] > git show --textconv :views/partials/header.php [130ms]
+2025-09-15 17:51:51.732 [info] > git ls-files --stage -- views/partials/header.php [114ms]
+2025-09-15 17:51:51.743 [info] > git show --textconv HEAD:views/partials/header.php [133ms]
+2025-09-15 17:51:51.743 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:51:51.750 [info] > git ls-tree -l HEAD -- views/partials/header.php [123ms]
+2025-09-15 17:51:51.750 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:51:51.750 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:51:51.812 [info] > git cat-file -s a578a945181586a6940947872fae080e254744c5 [73ms]
+2025-09-15 17:51:57.150 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:51:57.220 [info] > git config --get commit.template [78ms]
+2025-09-15 17:51:57.229 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [80ms]
+2025-09-15 17:51:57.229 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:51:57.315 [info] > git status -z -uall [80ms]
+2025-09-15 17:51:57.318 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
+2025-09-15 17:52:02.194 [info] > git ls-files --stage -- public/index.php [101ms]
+2025-09-15 17:52:02.202 [info] > git ls-tree -l HEAD -- public/index.php [102ms]
+2025-09-15 17:52:02.202 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:02.202 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:02.206 [info] > git show --textconv :public/index.php [129ms]
+2025-09-15 17:52:02.211 [info] > git show --textconv HEAD:public/index.php [126ms]
+2025-09-15 17:52:02.211 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:02.279 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [78ms]
+2025-09-15 17:52:04.632 [info] > git show --textconv :public/index.php [114ms]
+2025-09-15 17:52:04.633 [info] > git ls-files --stage -- public/index.php [94ms]
+2025-09-15 17:52:04.642 [info] > git show --textconv HEAD:public/index.php [117ms]
+2025-09-15 17:52:04.643 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:04.665 [info] > git ls-tree -l HEAD -- public/index.php [120ms]
+2025-09-15 17:52:04.665 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:04.666 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:04.714 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [75ms]
+2025-09-15 17:52:09.601 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:52:09.689 [info] > git config --get commit.template [97ms]
+2025-09-15 17:52:09.691 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [90ms]
+2025-09-15 17:52:09.691 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:52:09.827 [info] > git status -z -uall [129ms]
+2025-09-15 17:52:09.839 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [134ms]
+2025-09-15 17:52:09.969 [info] > git ls-files --stage -- public/index.php [205ms]
+2025-09-15 17:52:09.975 [info] > git show --textconv HEAD:public/index.php [220ms]
+2025-09-15 17:52:09.977 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:09.979 [info] > git ls-tree -l HEAD -- public/index.php [208ms]
+2025-09-15 17:52:09.979 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:09.980 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:09.985 [info] > git show --textconv :public/index.php [237ms]
+2025-09-15 17:52:10.056 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [80ms]
+2025-09-15 17:52:11.506 [info] > git show --textconv :public/index.php [118ms]
+2025-09-15 17:52:11.507 [info] > git show --textconv HEAD:public/index.php [112ms]
+2025-09-15 17:52:11.508 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:11.514 [info] > git ls-tree -l HEAD -- public/index.php [101ms]
+2025-09-15 17:52:11.514 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:11.514 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:11.517 [info] > git ls-files --stage -- public/index.php [113ms]
+2025-09-15 17:52:11.595 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [71ms]
+2025-09-15 17:52:14.815 [info] > git show --textconv :public/src/Controllers/PublicController.php [123ms]
+2025-09-15 17:52:14.822 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [104ms]
+2025-09-15 17:52:14.822 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:14.822 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:14.825 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [123ms]
+2025-09-15 17:52:14.825 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:14.831 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [123ms]
+2025-09-15 17:52:14.856 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:52:14.939 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [101ms]
+2025-09-15 17:52:14.952 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [88ms]
+2025-09-15 17:52:14.952 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:52:14.954 [info] > git config --get commit.template [98ms]
+2025-09-15 17:52:15.045 [info] > git status -z -uall [85ms]
+2025-09-15 17:52:15.047 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [78ms]
+2025-09-15 17:52:17.121 [info] > git show --textconv :public/src/Controllers/PublicController.php [121ms]
+2025-09-15 17:52:17.126 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [116ms]
+2025-09-15 17:52:17.126 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:17.127 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [106ms]
+2025-09-15 17:52:17.135 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [105ms]
+2025-09-15 17:52:17.135 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:17.135 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:17.204 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [69ms]
+2025-09-15 17:52:19.101 [info] > git show --textconv HEAD:public/index.php [116ms]
+2025-09-15 17:52:19.101 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:19.102 [info] > git ls-files --stage -- public/index.php [109ms]
+2025-09-15 17:52:19.111 [info] > git show --textconv :public/index.php [134ms]
+2025-09-15 17:52:19.125 [info] > git ls-tree -l HEAD -- public/index.php [124ms]
+2025-09-15 17:52:19.126 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:52:19.126 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:52:19.184 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [76ms]
+2025-09-15 17:53:14.884 [info] > git show --textconv :public/index.php [121ms]
+2025-09-15 17:53:14.890 [info] > git ls-files --stage -- public/index.php [114ms]
+2025-09-15 17:53:14.905 [info] > git ls-tree -l HEAD -- public/index.php [119ms]
+2025-09-15 17:53:14.905 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:53:14.905 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:53:14.909 [info] > git show --textconv HEAD:public/index.php [139ms]
+2025-09-15 17:53:14.909 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:53:14.970 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [73ms]
+2025-09-15 17:54:07.947 [info] > git show --textconv HEAD:public/index.php [111ms]
+2025-09-15 17:54:07.948 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:54:07.954 [info] > git show --textconv :public/index.php [126ms]
+2025-09-15 17:54:07.960 [info] > git ls-tree -l HEAD -- public/index.php [110ms]
+2025-09-15 17:54:07.960 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:54:07.961 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:54:07.975 [info] > git ls-files --stage -- public/index.php [132ms]
+2025-09-15 17:54:08.053 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 17:55:02.367 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:55:02.436 [info] > git config --get commit.template [82ms]
+2025-09-15 17:55:02.446 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 17:55:02.446 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:55:02.524 [info] > git status -z -uall [72ms]
+2025-09-15 17:55:02.529 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 17:55:15.010 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [130ms]
+2025-09-15 17:55:15.011 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:15.018 [info] > git show --textconv :public/src/Controllers/PublicController.php [149ms]
+2025-09-15 17:55:15.023 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [135ms]
+2025-09-15 17:55:15.067 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [148ms]
+2025-09-15 17:55:15.067 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:55:15.067 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:15.107 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [77ms]
+2025-09-15 17:55:40.931 [info] > git show --textconv :public/index.php [123ms]
+2025-09-15 17:55:40.937 [info] > git ls-files --stage -- public/index.php [113ms]
+2025-09-15 17:55:40.946 [info] > git ls-tree -l HEAD -- public/index.php [115ms]
+2025-09-15 17:55:40.946 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:55:40.946 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:40.954 [info] > git show --textconv HEAD:public/index.php [139ms]
+2025-09-15 17:55:40.955 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:41.018 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [75ms]
+2025-09-15 17:55:45.561 [info] > git show --textconv :views/index.php [114ms]
+2025-09-15 17:55:45.563 [info] > git show --textconv HEAD:views/index.php [106ms]
+2025-09-15 17:55:45.564 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:45.565 [info] > git ls-files --stage -- views/index.php [99ms]
+2025-09-15 17:55:45.591 [info] > git ls-tree -l HEAD -- views/index.php [116ms]
+2025-09-15 17:55:45.591 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:55:45.591 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:45.645 [info] > git cat-file -s 958ec51d9117b1acef03a80472d3b4f1f3b57a34 [72ms]
+2025-09-15 17:55:47.146 [info] > git show --textconv HEAD:views/index2.PHP [122ms]
+2025-09-15 17:55:47.146 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:47.159 [info] > git ls-files --stage -- views/index2.PHP [123ms]
+2025-09-15 17:55:47.165 [info] > git show --textconv :views/index2.PHP [159ms]
+2025-09-15 17:55:47.181 [info] > git ls-tree -l HEAD -- views/index2.PHP [135ms]
+2025-09-15 17:55:47.181 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:55:47.181 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index2.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex2.PHP%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:47.238 [info] > git cat-file -s b32202d0ed99521d0469e58abfb326e9b85b97cc [74ms]
+2025-09-15 17:55:55.115 [info] > git show --textconv :views/name.PHP [77ms]
+2025-09-15 17:55:55.116 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/name.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cname.PHP%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:55:55.127 [info] > git ls-files --stage -- views/name.PHP [81ms]
+2025-09-15 17:55:55.128 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/name.PHP.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cname.PHP%22%2C%22ref%22%3A%22%22%7D
+2025-09-15 17:55:55.422 [info] > git check-ignore -v -z --stdin [90ms]
+2025-09-15 17:55:55.902 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:55:55.996 [info] > git config --get commit.template [95ms]
+2025-09-15 17:55:56.005 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [86ms]
+2025-09-15 17:55:56.005 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:55:56.095 [info] > git status -z -uall [81ms]
+2025-09-15 17:55:56.097 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [77ms]
+2025-09-15 17:55:58.390 [info] > git show --textconv HEAD:views/1index.php [116ms]
+2025-09-15 17:55:58.391 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:58.401 [info] > git ls-tree -l HEAD -- views/1index.php [111ms]
+2025-09-15 17:55:58.401 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:55:58.401 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:55:58.406 [info] > git ls-files --stage -- views/1index.php [125ms]
+2025-09-15 17:55:58.415 [info] > git show --textconv :views/1index.php [150ms]
+2025-09-15 17:55:58.491 [info] > git cat-file -s 4f4246a583770550dc3464b08b435569f8bd493b [76ms]
+2025-09-15 17:56:01.608 [info] > git show --textconv :public/index.php [97ms]
+2025-09-15 17:56:01.637 [info] > git show --textconv HEAD:public/index.php [118ms]
+2025-09-15 17:56:01.637 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:01.650 [info] > git ls-tree -l HEAD -- public/index.php [115ms]
+2025-09-15 17:56:01.650 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:56:01.650 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:01.651 [info] > git ls-files --stage -- public/index.php [123ms]
+2025-09-15 17:56:01.727 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [70ms]
+2025-09-15 17:56:06.416 [info] > git show --textconv HEAD:views/partials/posts.php [113ms]
+2025-09-15 17:56:06.416 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:06.420 [info] > git show --textconv :views/partials/posts.php [126ms]
+2025-09-15 17:56:06.425 [info] > git ls-tree -l HEAD -- views/partials/posts.php [106ms]
+2025-09-15 17:56:06.425 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:56:06.426 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/posts.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cposts.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:06.432 [info] > git ls-files --stage -- views/partials/posts.php [122ms]
+2025-09-15 17:56:06.509 [info] > git cat-file -s 2279d90233d99450eca151946496392c9c263dd5 [71ms]
+2025-09-15 17:56:23.824 [info] > git check-ignore -v -z --stdin [82ms]
+2025-09-15 17:56:24.296 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:56:24.369 [info] > git config --get commit.template [80ms]
+2025-09-15 17:56:24.375 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 17:56:24.375 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:56:24.462 [info] > git status -z -uall [79ms]
+2025-09-15 17:56:24.464 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
+2025-09-15 17:56:28.153 [info] > git show --textconv HEAD:views/index.php [117ms]
+2025-09-15 17:56:28.154 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:28.162 [info] > git show --textconv :views/index.php [135ms]
+2025-09-15 17:56:28.166 [info] > git ls-tree -l HEAD -- views/index.php [110ms]
+2025-09-15 17:56:28.166 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:56:28.166 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:28.172 [info] > git ls-files --stage -- views/index.php [126ms]
+2025-09-15 17:56:28.257 [info] > git cat-file -s 958ec51d9117b1acef03a80472d3b4f1f3b57a34 [79ms]
+2025-09-15 17:56:29.275 [info] > git show --textconv HEAD:views/1index.php [114ms]
+2025-09-15 17:56:29.276 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:29.280 [info] > git ls-files --stage -- views/1index.php [107ms]
+2025-09-15 17:56:29.286 [info] > git show --textconv :views/1index.php [140ms]
+2025-09-15 17:56:29.287 [info] > git ls-tree -l HEAD -- views/1index.php [106ms]
+2025-09-15 17:56:29.287 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:56:29.288 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/1index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5C1index.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:29.354 [info] > git cat-file -s 4f4246a583770550dc3464b08b435569f8bd493b [68ms]
+2025-09-15 17:56:42.651 [info] > git show --textconv :public/index.php [125ms]
+2025-09-15 17:56:42.652 [info] > git show --textconv HEAD:public/index.php [120ms]
+2025-09-15 17:56:42.653 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:42.653 [info] > git ls-files --stage -- public/index.php [113ms]
+2025-09-15 17:56:42.677 [info] > git ls-tree -l HEAD -- public/index.php [129ms]
+2025-09-15 17:56:42.677 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:56:42.677 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:56:42.732 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [72ms]
+2025-09-15 17:59:16.536 [info] > git show --textconv :views/partials/header.php [136ms]
+2025-09-15 17:59:16.537 [info] > git ls-tree -l HEAD -- views/partials/header.php [99ms]
+2025-09-15 17:59:16.537 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:59:16.537 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:16.540 [info] > git show --textconv HEAD:views/partials/header.php [123ms]
+2025-09-15 17:59:16.541 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/views/partials/header.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cviews%5C%5Cpartials%5C%5Cheader.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:16.551 [info] > git ls-files --stage -- views/partials/header.php [123ms]
+2025-09-15 17:59:16.624 [info] > git cat-file -s a578a945181586a6940947872fae080e254744c5 [67ms]
+2025-09-15 17:59:29.858 [info] > git show --textconv :public/index.php [123ms]
+2025-09-15 17:59:29.861 [info] > git show --textconv HEAD:public/index.php [118ms]
+2025-09-15 17:59:29.862 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:29.865 [info] > git ls-files --stage -- public/index.php [114ms]
+2025-09-15 17:59:29.872 [info] > git ls-tree -l HEAD -- public/index.php [113ms]
+2025-09-15 17:59:29.872 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:59:29.873 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:29.941 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [68ms]
+2025-09-15 17:59:30.511 [info] > git show --textconv HEAD:public/src/Controllers/PublicController.php [119ms]
+2025-09-15 17:59:30.511 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:30.513 [info] > git show --textconv :public/src/Controllers/PublicController.php [129ms]
+2025-09-15 17:59:30.524 [info] > git ls-files --stage -- public/src/Controllers/PublicController.php [124ms]
+2025-09-15 17:59:30.548 [info] > git ls-tree -l HEAD -- public/src/Controllers/PublicController.php [140ms]
+2025-09-15 17:59:30.548 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:59:30.549 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/src/Controllers/PublicController.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Csrc%5C%5CControllers%5C%5CPublicController.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:30.607 [info] > git cat-file -s d9487519ecc13608b68dac83f8910037259b7bac [76ms]
+2025-09-15 17:59:36.759 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:59:36.842 [info] > git config --get commit.template [84ms]
+2025-09-15 17:59:36.847 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [79ms]
+2025-09-15 17:59:36.847 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:59:36.927 [info] > git status -z -uall [74ms]
+2025-09-15 17:59:36.930 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-09-15 17:59:38.412 [info] > git show --textconv HEAD:public/index.php [93ms]
+2025-09-15 17:59:38.413 [warning] [GitFileSystemProvider][readFile] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:38.416 [info] > git show --textconv :public/index.php [104ms]
+2025-09-15 17:59:38.431 [info] > git ls-tree -l HEAD -- public/index.php [93ms]
+2025-09-15 17:59:38.431 [info] fatal: Not a valid object name HEAD
+2025-09-15 17:59:38.431 [warning] [GitFileSystemProvider][stat] File not found - git:/c%3A/Users/opilane/Desktop/MM23%20izabela/public/index.php.git?%7B%22path%22%3A%22c%3A%5C%5CUsers%5C%5Copilane%5C%5CDesktop%5C%5CMM23%20izabela%5C%5Cpublic%5C%5Cindex.php%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-15 17:59:38.448 [info] > git ls-files --stage -- public/index.php [118ms]
+2025-09-15 17:59:38.520 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [67ms]
+2025-09-15 17:59:41.946 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:59:42.016 [info] > git config --get commit.template [71ms]
+2025-09-15 17:59:42.024 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [72ms]
+2025-09-15 17:59:42.024 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:59:42.104 [info] > git status -z -uall [74ms]
+2025-09-15 17:59:42.108 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2025-09-15 17:59:49.599 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [82ms]
+2025-09-15 17:59:49.599 [info] fatal: bad revision 'refs/heads/main'
+2025-09-15 17:59:49.600 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2025-09-15 17:59:58.313 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [89ms]
+2025-09-15 17:59:58.313 [info] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+2025-09-15 17:59:58.390 [info] > git config --get-all user.name [71ms]
+2025-09-15 17:59:58.405 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-15 17:59:58.473 [info] > git config --get commit.template [75ms]
+2025-09-15 17:59:58.480 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [74ms]
+2025-09-15 17:59:58.480 [warning] [Git][getBranch] No such branch: main
+2025-09-15 17:59:58.565 [info] > git status -z -uall [79ms]
+2025-09-15 17:59:58.568 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [74ms]
+2025-09-15 18:00:00.539 [info] > git ls-files --stage -- public/index.php [104ms]
+2025-09-15 18:00:00.763 [info] > git cat-file -s 30b524a2d50b1a5bc8f7dcd1a76853d7fa1ac39b [211ms]
+2025-09-15 18:00:00.869 [info] > git show --textconv :public/index.php [88ms]
